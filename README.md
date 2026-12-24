@@ -1,6 +1,6 @@
 *********Superman Logo*********
 
-This is a drawing of the iconic Superman "S" Logo drawn programmatically using C++ code in Code::Blocks.
+This is a drawing of the iconic Superman "S" Logo drawn programmatically using C++ code with graphics.h in Code::Blocks.
 
 *****Screenshot*****
 
