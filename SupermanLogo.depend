@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1798110269 source:c:\users\lenovo\desktop\supermanlogo\main.cpp
+	"graphics.h"
+	<conio.h>
+
+1798111617 c:\users\lenovo\desktop\supermanlogo\graphics.h
+	<windows.h>
+	<limits.h>
+	<sstream>
+
